@@ -90,6 +90,7 @@ start() {
   network=$(sed -n 's/^IPV4_NETWORK=//p' mailcow.conf)
   sed -i \
     -e 's/^SKIP_LETS_ENCRYPT=.*/SKIP_LETS_ENCRYPT=y/' \
+    -e 's/^SKIP_UNBOUND_HEALTHCHECK=.*/SKIP_UNBOUND_HEALTHCHECK=y/' \
     -e "s/^#\?API_KEY=.*/API_KEY=${API_KEY}/" \
     -e "s/^#\?API_ALLOW_FROM=.*/API_ALLOW_FROM=127.0.0.1,${network}.1/" \
     mailcow.conf
