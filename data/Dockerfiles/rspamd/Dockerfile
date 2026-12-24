@@ -2,7 +2,7 @@ FROM debian:trixie-slim
 LABEL maintainer="The Infrastructure Company GmbH <info@servercow.de>"
 
 ARG DEBIAN_FRONTEND=noninteractive
-ARG RSPAMD_VER=rspamd_4.3.2-1~7198a00
+ARG RSPAMD_VER=rspamd_4.3.4-1~861c9d4
 ARG CODENAME=trixie
 ENV LC_ALL=C
 
